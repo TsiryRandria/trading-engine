@@ -1,0 +1,52 @@
+# Configuration MetaTrader 5
+mt5:
+  login: 32300023
+  password: "Tsiry2005@"
+  server: "Deriv-Demo"
+  terminal_path: "C:\\Program Files\\MetaTrader 5\\terminal64.exe"
+
+# Configuration Générale
+trading:
+  magic_number: 777999
+  deviation: 10 # Slippage max
+  markets:
+    - EURUSD
+    - GBPUSD
+    - USDJPY
+    - XAUUSD
+    - US30
+    - NAS100
+  timeframes:
+    - M5
+    - M15
+    - H1
+    - H4
+
+# Gestion du Risque (Priorité absolue)
+risk:
+  risk_per_trade_pct: 1.0       # 1% par trade max
+  min_reward_risk_ratio: 2.0    # Ratio RR minimum 1:2
+  daily_loss_limit_pct: 3.0     # Couper le bot si -3% dans la journée
+  weekly_loss_limit_pct: 6.0    # Couper le bot si -6% dans la semaine
+  max_drawdown_pct: 10.0
+  break_even_trigger_rr: 1.0    # Placer à BE quand on atteint 1:1
+
+# Sessions de Trading (Heures du serveur MT5)
+sessions:
+  london_open: "08:00"
+  london_close: "16:30"
+  new_york_open: "13:00"
+  new_york_close: "21:00"
+  trade_only_in_session: true
+
+# Filtre d'Actualités (Forex Factory API fictive/configuration)
+news:
+  avoid_high_impact: true
+  pause_before_mins: 30
+  pause_after_mins: 30
+
+# Telegram Notifications
+telegram:
+  enabled: false
+  bot_token: "YOUR_TELEGRAM_BOT_TOKEN"
+  chat_id: "YOUR_CHAT_ID"
